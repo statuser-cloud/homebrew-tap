@@ -5,23 +5,23 @@ class Statuser < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/statuser-cloud/cli/releases/download/v0.3.1/statuser-macos-arm64.tar.gz"
-      sha256 "5f5805ad8ee6fc48a3f0203e73d11c901784a318409da43632e61dc7b67e9334"
+      url "https://github.com/statuser-cloud/cli/releases/download/v0.4.0/statuser-macos-arm64.tar.gz"
+      sha256 "586801a00a9f259a15091a229744b1d9ef865d40e2ff98e668a97c5a52818b45"
     end
     on_intel do
-      url "https://github.com/statuser-cloud/cli/releases/download/v0.3.1/statuser-macos-x64.tar.gz"
-      sha256 "ad61274e29fba04c7d6b86e0a2b9f8daaa9e79ce1d966d4d867ae38876b0773e"
+      url "https://github.com/statuser-cloud/cli/releases/download/v0.4.0/statuser-macos-x64.tar.gz"
+      sha256 "57263ad78284cbcf04c05d99d822ff1712ed4391593a17051ce9256d505c5278"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/statuser-cloud/cli/releases/download/v0.3.1/statuser-linux-arm64.tar.gz"
-      sha256 "292d7d3aa64a448298410257ebe6802567613e5ad2b30b1e0dc138261255ec51"
+      url "https://github.com/statuser-cloud/cli/releases/download/v0.4.0/statuser-linux-arm64.tar.gz"
+      sha256 "5a9d0535baaf23ce90db8dcb48eef9ac10b7015ddf9c01f1c9f5792884828bd3"
     end
     on_intel do
-      url "https://github.com/statuser-cloud/cli/releases/download/v0.3.1/statuser-linux-x64.tar.gz"
-      sha256 "2d6ef4a643ac82ce5f66ac67de99430235cb4fbcc021c2def9db75d83aea8469"
+      url "https://github.com/statuser-cloud/cli/releases/download/v0.4.0/statuser-linux-x64.tar.gz"
+      sha256 "67307a6d27499b06e2a508c3030e7715919e321d46c99e8b4a95823599216a2f"
     end
   end
 
